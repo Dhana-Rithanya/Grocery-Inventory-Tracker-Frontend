@@ -1,0 +1,47 @@
+.edit-box {
+  background: white;
+  padding: 30px;
+  max-width: 500px;
+  margin: 40px auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+.edit-title {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: blue;
+  font-weight: 600;
+}
+
+.edit-box label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: black;
+}
+
+.edit-box .input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  border: 2px solid #d0e2ff;
+  font-size: 16px;
+}
+
+.save {
+  width: 100%;
+  padding: 12px;
+  background: #34a853;
+  color: white;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.save:hover {
+  background: #2c8a44;
+}

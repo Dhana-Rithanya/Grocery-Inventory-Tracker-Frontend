@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Milk",
+    "category": "Dairy",
+    "quantity": 2,
+    "expiryDate": "2025-12-23",
+    "price": 50,
+    "notes": "Low-fat milk"
+  },
+  {
+    "id": 2,
+    "name": "Eggs",
+    "category": "Dairy",
+    "quantity": 12,
+    "expiryDate": "2026-01-18",
+    "price": 60,
+    "notes": ""
+  },
+  {
+    "id": 3,
+    "name": "Bananas",
+    "category": "Fruits",
+    "quantity": 6,
+    "expiryDate": "2025-12-22",
+    "price": 40,
+    "notes": "Ripening fast"
+  },
+  {
+    "id": 4,
+    "name": "Tomatoes",
+    "category": "Vegetables",
+    "quantity": 1,
+    "expiryDate": "2025-12-30",
+    "price": 25,
+    "notes": "LOW STOCK"
+  },
+  {
+    "id": 5,
+    "name": "Bread",
+    "category": "Bakery",
+    "quantity": 1,
+    "expiryDate": "2025-12-19",
+    "price": 30,
+    "notes": "LOW STOCK - expires soon"
+  },
+  {
+    "id": 6,
+    "name": "Chicken Breast",
+    "category": "Meat",
+    "quantity": 3,
+    "expiryDate": "2025-12-18",
+    "price": 180,
+    "notes": "EXPIRED"
+  },
+  {
+    "id": 7,
+    "name": "Curd",
+    "category": "Dairy",
+    "quantity": 2,
+    "expiryDate": "2025-12-20",
+    "price": 35,
+    "notes": "Expires Soon"
+  },
+  {
+    "id": 8,
+    "name": "Apples",
+    "category": "Fruits",
+    "quantity": 10,
+    "expiryDate": "2025-12-30",
+    "price": 120,
+    "notes": ""
+  },
+  {
+    "id": 9,
+    "name": "Onions",
+    "category": "Vegetables",
+    "quantity": 8,
+    "expiryDate": "2026-04-06",
+    "price": 45,
+    "notes": ""
+  },
+  {
+    "id": 10,
+    "name": "Yogurt",
+    "category": "Dairy",
+    "quantity": 1,
+    "expiryDate": "2025-12-21",
+    "price": 20,
+    "notes": "LOW STOCK"
+  }
+]
